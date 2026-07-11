@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+#header-section-2 {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+}
+
+/* Custom Header header-section-1 Start */
+/* .fs-7 {
+    font-size: 0.85rem;
+}
+
+#header-section-1 .bi {
+    transition: all .3s ease;
+}
+
+#header-section-1 .bi-facebook:hover {
+    color: #1877f2;
+}
+
+#header-section-1 .bi-twitter-x:hover {
+    color: #0c4896;
+}
+
+#header-section-1 .bi-youtube:hover {
+    color: #ff0000;
+}
+
+#header-section-1 span {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#header-section-1 span:hover {
+    color: #0ea5e9 !important;
+}
+
+#header-section-1 span:hover i {
+    color: #0ea5e9 !important;
+}
+
+
+#header-section-1 .fw-bold {
+    transition: all 0.3s ease;
+}
+
+#header-section-1 .fw-bold:hover {
+    color: #0ea5e9 !important;
+} */
+
+/* Custom Header header-section-1 End */
+
+
+
+/* Custom Header header-section-2 Start */
+.navbar-nav .nav-link {
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #0ea5e9 !important;
+}
+
+/* Custom Header header-section-2 End */
+
+
+
+/* Breadcrumb-Section Start */
+#breadcrumb-section {
+    background: rgba(0, 0, 0, 0.5) url(../img/Breadcrumb\ Bg-1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 30vh;
+    background-blend-mode: multiply;
+    display: flex;
+    align-items: center;
+}
+
+#breadcrumb-section .text-center a {
+    transition: 0.3s ease;
+}
+
+#breadcrumb-section .text-center a:hover {
+    color: #0ea5e9 !important;
+}
+
+/* Breadcrumb-Section End */
+
+
+
+/* Carousel-Section Start */
+.img-zoom-container {
+    overflow: hidden;
+    position: relative;
+}
+
+.img-zoom-container img {
+    transition: transform 0.5s ease-in-out;
+}
+
+.img-zoom-container:hover img {
+    transform: scale(1.1);
+}
+
+#carousel-section .carousel-inner .carousel-item img {
+    height: 70vh;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+/* Carousel Bg-img Dark Overlay */
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* 0.5 = 50% Dark */
+    z-index: 1;
+}
+
+/* The text will not be on top of the Overlay. */
+.carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 80%;
+}
+
+#carousel-section .carousel-inner .carousel-item .carousel-caption .text-shadow-lg {
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+#carousel-section .carousel-inner .carousel-item .carousel-caption .text-shadow-md {
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Carousel-Section End */
+
+
+
+/* Custom Footer-section Start */
+.hover-white:hover {
+    color: #fff !important;
+}
+
+.tracking-wide {
+    letter-spacing: 1px;
+}
+
+/* Custom Footer-section End */
+
+
+
+/* Contact-Section Start */
+.hover-opacity-100:hover {
+    opacity: 1 !important;
+}
+/* Contact-Section End */
